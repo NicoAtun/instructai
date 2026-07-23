@@ -1,0 +1,1816 @@
+// Version: 4.0.0
+type AccessControlState__782647272 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, UserRole__362589967>
+  };
+type ApprovalStatus__168584935 =
+  {#Approved; #ChangesRequested; #InReview; #Pending};
+type ApprovalStatus__364770267 =
+  {#Approved; #ChangesRequested; #InReview; #Pending};
+type ApprovalStatus__480359303 =
+  {#Approved; #ChangesRequested; #InReview; #Pending};
+type ApprovalStatus__770348582 =
+  {#Approved; #ChangesRequested; #InReview; #Pending};
+type ApprovalStatus__857639232 =
+  {#Approved; #ChangesRequested; #InReview; #Pending};
+type AssetStatus__331381592 =
+  {#NotRequested; #NotRequired; #Received; #Requested};
+type AssetStatus__482767589 =
+  {#NotRequested; #NotRequired; #Received; #Requested};
+type AssetStatus__516716777 =
+  {#NotRequested; #NotRequired; #Received; #Requested};
+type AssetStatus__586045922 =
+  {#NotRequested; #NotRequired; #Received; #Requested};
+type AssetStatus__713883527 =
+  {#NotRequested; #NotRequired; #Received; #Requested};
+type AudienceSegment__1058857369 =
+  {
+    #CurrentClients;
+    #FormerClients;
+    #MarketingSubscribers;
+    #ProfessionalNetwork;
+    #ProspectiveClients
+  };
+type AudienceSegment__196655522 =
+  {
+    #CurrentClients;
+    #FormerClients;
+    #MarketingSubscribers;
+    #ProfessionalNetwork;
+    #ProspectiveClients
+  };
+type AudienceSegment__231544386 =
+  {
+    #CurrentClients;
+    #FormerClients;
+    #MarketingSubscribers;
+    #ProfessionalNetwork;
+    #ProspectiveClients
+  };
+type AudienceSegment__411843300 =
+  {
+    #CurrentClients;
+    #FormerClients;
+    #MarketingSubscribers;
+    #ProfessionalNetwork;
+    #ProspectiveClients
+  };
+type AudienceSegment__514683133 =
+  {
+    #CurrentClients;
+    #FormerClients;
+    #MarketingSubscribers;
+    #ProfessionalNetwork;
+    #ProspectiveClients
+  };
+type CampaignStatus__45157025 =
+  {#Archived; #Draft; #Ready; #Scheduled; #Sent};
+type CampaignStatus__589901043 =
+  {#Archived; #Draft; #Ready; #Scheduled; #Sent};
+type CampaignStatus__596818003 =
+  {#Archived; #Draft; #Ready; #Scheduled; #Sent};
+type CampaignStatus__701465028 =
+  {#Archived; #Draft; #Ready; #Scheduled; #Sent};
+type CampaignStatus__83800273 =
+  {#Archived; #Draft; #Ready; #Scheduled; #Sent};
+type CampaignType__144686258 =
+  {
+    #AccessibilityGuidance;
+    #AnnualVideoUpdateReminder;
+    #CaseStudy;
+    #CommunicationPlanningResource;
+    #NewVideoExample;
+    #SemesterPlanningReminder;
+    #ServiceAnnouncement
+  };
+type CampaignType__673691907 =
+  {
+    #AccessibilityGuidance;
+    #AnnualVideoUpdateReminder;
+    #CaseStudy;
+    #CommunicationPlanningResource;
+    #NewVideoExample;
+    #SemesterPlanningReminder;
+    #ServiceAnnouncement
+  };
+type CampaignType__831633994 =
+  {
+    #AccessibilityGuidance;
+    #AnnualVideoUpdateReminder;
+    #CaseStudy;
+    #CommunicationPlanningResource;
+    #NewVideoExample;
+    #SemesterPlanningReminder;
+    #ServiceAnnouncement
+  };
+type CampaignType__852142331 =
+  {
+    #AccessibilityGuidance;
+    #AnnualVideoUpdateReminder;
+    #CaseStudy;
+    #CommunicationPlanningResource;
+    #NewVideoExample;
+    #SemesterPlanningReminder;
+    #ServiceAnnouncement
+  };
+type CampaignType__894664166 =
+  {
+    #AccessibilityGuidance;
+    #AnnualVideoUpdateReminder;
+    #CaseStudy;
+    #CommunicationPlanningResource;
+    #NewVideoExample;
+    #SemesterPlanningReminder;
+    #ServiceAnnouncement
+  };
+type CaseStudy__128888128 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : PermissionStatus__263696352;
+    qualifiedResult : ?Text;
+    qualifiedResultVerification : ClaimVerificationStatus__161756170;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type CaseStudy__86639851 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : Text;
+    qualifiedResult : ?Text;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type ClaimVerificationStatus__161756170 =
+  {
+    #ClientReported;
+    #ClientVerified;
+    #InternallyVerified;
+    #ThirdPartyVerified;
+    #Unverified
+  };
+type ClaimVerificationStatus__240004960 =
+  {
+    #ClientReported;
+    #ClientVerified;
+    #InternallyVerified;
+    #ThirdPartyVerified;
+    #Unverified
+  };
+type ClaimVerificationStatus__427461267 =
+  {
+    #ClientReported;
+    #ClientVerified;
+    #InternallyVerified;
+    #ThirdPartyVerified;
+    #Unverified
+  };
+type ClaimVerificationStatus__885916974 =
+  {
+    #ClientReported;
+    #ClientVerified;
+    #InternallyVerified;
+    #ThirdPartyVerified;
+    #Unverified
+  };
+type CommunicationChannel__1069559429 =
+  {#Email; #InPersonMeeting; #Other; #Phone; #Proposal; #VideoMeeting};
+type CommunicationChannel__255833836 =
+  {#Email; #InPersonMeeting; #Other; #Phone; #Proposal; #VideoMeeting};
+type CommunicationChannel__585809663 =
+  {#Email; #InPersonMeeting; #Other; #Phone; #Proposal; #VideoMeeting};
+type CommunicationChannel__646151809 =
+  {#Email; #InPersonMeeting; #Other; #Phone; #Proposal; #VideoMeeting};
+type CommunicationChannel__844471555 =
+  {#Email; #InPersonMeeting; #Other; #Phone; #Proposal; #VideoMeeting};
+type CommunicationPreference__176726418 =
+  {#Email; #InPerson; #NoPreference; #Phone; #VideoMeeting};
+type CommunicationPreference__347528359 =
+  {#Email; #InPerson; #NoPreference; #Phone; #VideoMeeting};
+type CommunicationPreference__479111484 =
+  {#Email; #InPerson; #NoPreference; #Phone; #VideoMeeting};
+type CommunicationPreference__661923000 =
+  {#Email; #InPerson; #NoPreference; #Phone; #VideoMeeting};
+type CommunicationPreference__765886506 =
+  {#Email; #InPerson; #NoPreference; #Phone; #VideoMeeting};
+type CommunicationRecord__1018775657 =
+  {
+    channel : CommunicationChannel__255833836;
+    contactId : ?Nat;
+    date : Int;
+    followUpDate : ?Int;
+    followUpRequired : Bool;
+    id : Nat;
+    institutionId : ?Nat;
+    relatedLeadId : ?Nat;
+    relatedProjectId : ?Nat;
+    subject : Text;
+    summary : Text
+  };
+type CommunicationRecord__170233483 =
+  {
+    channel : CommunicationChannel__1069559429;
+    contactId : ?Nat;
+    date : Int;
+    followUpDate : ?Int;
+    followUpRequired : Bool;
+    id : Nat;
+    institutionId : ?Nat;
+    relatedLeadId : ?Nat;
+    relatedProjectId : ?Nat;
+    subject : Text;
+    summary : Text
+  };
+type CommunicationRecord__270215481 =
+  {
+    channel : CommunicationChannel__646151809;
+    contactId : ?Nat;
+    date : Int;
+    followUpDate : ?Int;
+    followUpRequired : Bool;
+    id : Nat;
+    institutionId : ?Nat;
+    relatedLeadId : ?Nat;
+    relatedProjectId : ?Nat;
+    subject : Text;
+    summary : Text
+  };
+type CommunicationRecord__43821214 =
+  {
+    channel : CommunicationChannel__844471555;
+    contactId : ?Nat;
+    date : Int;
+    followUpDate : ?Int;
+    followUpRequired : Bool;
+    id : Nat;
+    institutionId : ?Nat;
+    relatedLeadId : ?Nat;
+    relatedProjectId : ?Nat;
+    subject : Text;
+    summary : Text
+  };
+type CommunicationRecord__775930355 =
+  {
+    channel : CommunicationChannel__585809663;
+    contactId : ?Nat;
+    date : Int;
+    followUpDate : ?Int;
+    followUpRequired : Bool;
+    id : Nat;
+    institutionId : ?Nat;
+    relatedLeadId : ?Nat;
+    relatedProjectId : ?Nat;
+    subject : Text;
+    summary : Text
+  };
+type Contact__161590982 =
+  {
+    communicationPreference : CommunicationPreference__347528359;
+    department : Text;
+    email : Text;
+    hubspotId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    lastContact : ?Int;
+    marketingConsent : Bool;
+    name : Text;
+    nextFollowUp : ?Int;
+    notes : Text;
+    phone : Text;
+    title : Text;
+    unsubscribed : Bool
+  };
+type Contact__172603178 =
+  {
+    communicationPreference : CommunicationPreference__661923000;
+    department : Text;
+    email : Text;
+    hubspotId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    lastContact : ?Int;
+    marketingConsent : Bool;
+    name : Text;
+    nextFollowUp : ?Int;
+    notes : Text;
+    phone : Text;
+    title : Text;
+    unsubscribed : Bool
+  };
+type Contact__179188661 =
+  {
+    communicationPreference : CommunicationPreference__479111484;
+    department : Text;
+    email : Text;
+    hubspotId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    lastContact : ?Int;
+    marketingConsent : Bool;
+    name : Text;
+    nextFollowUp : ?Int;
+    notes : Text;
+    phone : Text;
+    title : Text;
+    unsubscribed : Bool
+  };
+type Contact__272074285 =
+  {
+    communicationPreference : CommunicationPreference__176726418;
+    department : Text;
+    email : Text;
+    hubspotId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    lastContact : ?Int;
+    marketingConsent : Bool;
+    name : Text;
+    nextFollowUp : ?Int;
+    notes : Text;
+    phone : Text;
+    title : Text;
+    unsubscribed : Bool
+  };
+type Contact__569657816 =
+  {
+    communicationPreference : CommunicationPreference__765886506;
+    department : Text;
+    email : Text;
+    hubspotId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    lastContact : ?Int;
+    marketingConsent : Bool;
+    name : Text;
+    nextFollowUp : ?Int;
+    notes : Text;
+    phone : Text;
+    title : Text;
+    unsubscribed : Bool
+  };
+type CrmPermissionStatus__65020432 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type CrmPermissionStatus__92064305 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type Data__552063367<K, V> = {var count : Nat__93962160; kvs : [var ?(K, V)]};
+type EmailProviderConfig__1001687334 =
+  {apiKey : Text; configured : Bool; fromDomain : Text; provider : Text};
+type EmailProviderConfig__290508682 =
+  {apiKey : Text; configured : Bool; fromDomain : Text; provider : Text};
+type EmailProviderConfig__472364415 =
+  {apiKey : Text; configured : Bool; fromDomain : Text; provider : Text};
+type EmailProviderConfig__640943357 =
+  {apiKey : Text; configured : Bool; fromDomain : Text; provider : Text};
+type EmailProviderConfig__652587719 =
+  {apiKey : Text; configured : Bool; fromDomain : Text; provider : Text};
+type EmailSettings__178522205 =
+  {
+    generalInquiryEmail : Text;
+    primaryEmail : Text;
+    projectEmail : Text;
+    proposalEmail : Text;
+    replyToAddress : Text;
+    senderDisplayName : Text
+  };
+type EmailSettings__386305594 =
+  {
+    generalInquiryEmail : Text;
+    primaryEmail : Text;
+    projectEmail : Text;
+    proposalEmail : Text;
+    replyToAddress : Text;
+    senderDisplayName : Text
+  };
+type EmailSettings__405965504 =
+  {
+    generalInquiryEmail : Text;
+    primaryEmail : Text;
+    projectEmail : Text;
+    proposalEmail : Text;
+    replyToAddress : Text;
+    senderDisplayName : Text
+  };
+type EmailSettings__486801394 =
+  {
+    generalInquiryEmail : Text;
+    primaryEmail : Text;
+    projectEmail : Text;
+    proposalEmail : Text;
+    replyToAddress : Text;
+    senderDisplayName : Text
+  };
+type EmailSettings__773898334 =
+  {
+    generalInquiryEmail : Text;
+    primaryEmail : Text;
+    projectEmail : Text;
+    proposalEmail : Text;
+    replyToAddress : Text;
+    senderDisplayName : Text
+  };
+type HubSpotConfig__326449057 =
+  {apiKey : Text; enabled : Bool; lastSyncAt : ?Int; portalId : Text};
+type HubSpotConfig__335813153 =
+  {apiKey : Text; enabled : Bool; lastSyncAt : ?Int; portalId : Text};
+type HubSpotConfig__871852663 =
+  {apiKey : Text; enabled : Bool; lastSyncAt : ?Int; portalId : Text};
+type HubSpotConfig__929229574 =
+  {apiKey : Text; enabled : Bool; lastSyncAt : ?Int; portalId : Text};
+type HubSpotConfig__940790495 =
+  {apiKey : Text; enabled : Bool; lastSyncAt : ?Int; portalId : Text};
+type InstitutionType__284036471 =
+  {
+    #College;
+    #CommunityCollege;
+    #GovernmentAgency;
+    #K12;
+    #Nonprofit;
+    #Other;
+    #ResearchInstitute;
+    #University
+  };
+type InstitutionType__448695161 =
+  {
+    #College;
+    #CommunityCollege;
+    #GovernmentAgency;
+    #K12;
+    #Nonprofit;
+    #Other;
+    #ResearchInstitute;
+    #University
+  };
+type InstitutionType__594340101 =
+  {
+    #College;
+    #CommunityCollege;
+    #GovernmentAgency;
+    #K12;
+    #Nonprofit;
+    #Other;
+    #ResearchInstitute;
+    #University
+  };
+type InstitutionType__715109243 =
+  {
+    #College;
+    #CommunityCollege;
+    #GovernmentAgency;
+    #K12;
+    #Nonprofit;
+    #Other;
+    #ResearchInstitute;
+    #University
+  };
+type InstitutionType__98370294 =
+  {
+    #College;
+    #CommunityCollege;
+    #GovernmentAgency;
+    #K12;
+    #Nonprofit;
+    #Other;
+    #ResearchInstitute;
+    #University
+  };
+type Institution__270165854 =
+  {
+    activeClient : Bool;
+    completedProjectIds : [Nat];
+    currentProjectIds : [Nat];
+    hubspotId : ?Text;
+    id : Nat;
+    institutionType : InstitutionType__448695161;
+    location : Text;
+    name : Text;
+    notes : Text;
+    website : Text
+  };
+type Institution__557357113 =
+  {
+    activeClient : Bool;
+    completedProjectIds : [Nat];
+    currentProjectIds : [Nat];
+    hubspotId : ?Text;
+    id : Nat;
+    institutionType : InstitutionType__284036471;
+    location : Text;
+    name : Text;
+    notes : Text;
+    website : Text
+  };
+type Institution__616620715 =
+  {
+    activeClient : Bool;
+    completedProjectIds : [Nat];
+    currentProjectIds : [Nat];
+    hubspotId : ?Text;
+    id : Nat;
+    institutionType : InstitutionType__98370294;
+    location : Text;
+    name : Text;
+    notes : Text;
+    website : Text
+  };
+type Institution__790496970 =
+  {
+    activeClient : Bool;
+    completedProjectIds : [Nat];
+    currentProjectIds : [Nat];
+    hubspotId : ?Text;
+    id : Nat;
+    institutionType : InstitutionType__594340101;
+    location : Text;
+    name : Text;
+    notes : Text;
+    website : Text
+  };
+type Institution__865346100 =
+  {
+    activeClient : Bool;
+    completedProjectIds : [Nat];
+    currentProjectIds : [Nat];
+    hubspotId : ?Text;
+    id : Nat;
+    institutionType : InstitutionType__715109243;
+    location : Text;
+    name : Text;
+    notes : Text;
+    website : Text
+  };
+type Internal__455405067<K, V> =
+  {children : [var ?Node__279997185<K, V>]; data : Data__552063367<K, V>};
+type LeadNote__105693830 = {author : Text; text : Text; timestamp : Nat};
+type LeadNote__562745474 = {author : Text; text : Text; timestamp : Nat};
+type LeadStatus__1050989681 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type LeadStatus__281545272 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type Lead__594915912 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [LeadNote__105693830];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : LeadStatus__1050989681;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type Lead__958619761 =
+  {
+    email : Text;
+    id : Nat;
+    institution : Text;
+    message : Text;
+    name : Text;
+    role : Text;
+    submittedAt : Nat
+  };
+type Leaf__114713147<K, V> = {data : Data__552063367<K, V>};
+type List__716101829<T> =
+  {
+    var blockIndex : Nat__93962160;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__93962160
+  };
+type List__852723865<T> = List__716101829<T>;
+type Map__190625089<K, V> = Map__719753394<K, V>;
+type Map__246123559<K, V> = Map__190625089<K, V>;
+type Map__719753394<K, V> =
+  {var root : Node__279997185<K, V>; var size : Nat__93962160};
+type Nat__920180692 = Nat;
+type Nat__93962160 = Nat__920180692;
+type NewAccessControlState__506605775 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, NewUserRole__106048918>
+  };
+type NewAccessControlState__876695101 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, NewUserRole__239076132>
+  };
+type NewAccessControlState__943752690 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, NewUserRole__311666350>
+  };
+type NewActor__1047215954 =
+  {
+    var accessControlState : OldAccessControlState__194638003;
+    var campaigns : List__852723865<NewsletterCampaign__26299085>;
+    var caseStudies : List__852723865<OldCaseStudy__304938024>;
+    var communications : List__852723865<CommunicationRecord__270215481>;
+    var contacts : List__852723865<Contact__179188661>;
+    var emailProviderConfig : {var value : EmailProviderConfig__472364415};
+    var emailSettings : {var value : EmailSettings__386305594};
+    var hubSpotConfig : {var value : HubSpotConfig__929229574};
+    var institutions : List__852723865<Institution__557357113>;
+    var leads : List__852723865<OldLead__980528619>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<Project__536128719>;
+    var settings : {var value : OldSiteSettings__405107901}
+  };
+type NewActor__190489441 =
+  {
+    var accessControlState : AccessControlState__782647272;
+    var leads : List__852723865<Lead__958619761>;
+    var nextLeadId : {var value : Nat};
+    var settings : {var value : SiteSettings__558131081}
+  };
+type NewActor__286372952 =
+  {
+    var accessControlState : NewAccessControlState__506605775;
+    var campaigns : List__852723865<NewsletterCampaign__129921356>;
+    var caseStudies : List__852723865<NewCaseStudy__12987757>;
+    var communications : List__852723865<CommunicationRecord__43821214>;
+    var contacts : List__852723865<Contact__161590982>;
+    var emailProviderConfig : {var value : EmailProviderConfig__652587719};
+    var emailSettings : {var value : EmailSettings__773898334};
+    var hubSpotConfig : {var value : HubSpotConfig__871852663};
+    var institutions : List__852723865<Institution__790496970>;
+    var leads : List__852723865<NewLead__1064133015>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<NewProject__582637145>;
+    var settings : {var value : NewSiteSettings__582967074}
+  };
+type NewActor__439898223 =
+  {
+    var accessControlState : NewAccessControlState__876695101;
+    var caseStudies : List__852723865<CaseStudy__86639851>;
+    var leads : List__852723865<NewLead__715675456>;
+    var nextLeadId : {var value : Nat};
+    var settings : {var value : NewSiteSettings__590958100}
+  };
+type NewActor__765936732 =
+  {
+    var accessControlState : NewAccessControlState__943752690;
+    var campaigns : List__852723865<NewsletterCampaign__702063480>;
+    var caseStudies : List__852723865<NewCaseStudy__303314214>;
+    var communications : List__852723865<CommunicationRecord__1018775657>;
+    var contacts : List__852723865<Contact__172603178>;
+    var emailProviderConfig : {var value : EmailProviderConfig__1001687334};
+    var emailSettings : {var value : EmailSettings__178522205};
+    var hubSpotConfig : {var value : HubSpotConfig__940790495};
+    var institutions : List__852723865<Institution__616620715>;
+    var leads : List__852723865<NewLead__2431064>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<Project__575928029>;
+    var settings : {var value : NewSiteSettings__1034129258}
+  };
+type NewActor__782698806 =
+  {
+    var accessControlState : OldAccessControlState__384711326;
+    var campaigns : List__852723865<NewsletterCampaign__1036696778>;
+    var caseStudies : List__852723865<OldCaseStudy__794163973>;
+    var communications : List__852723865<CommunicationRecord__170233483>;
+    var contacts : List__852723865<Contact__272074285>;
+    var emailProviderConfig : {var value : EmailProviderConfig__290508682};
+    var emailSettings : {var value : EmailSettings__486801394};
+    var hubSpotConfig : {var value : HubSpotConfig__335813153};
+    var institutions : List__852723865<Institution__865346100>;
+    var leads : List__852723865<OldLead__631774950>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<Project__591597801>;
+    var settings : {var value : NewSiteSettings__252028546}
+  };
+type NewCaseStudy__12987757 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : SitePermissionStatus__153491766;
+    qualifiedResult : ?Text;
+    qualifiedResultVerification : ClaimVerificationStatus__240004960;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type NewCaseStudy__303314214 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : Text;
+    qualifiedResult : ?Text;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type NewCrmPermissionStatus__387146287 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type NewLeadNote__612000522 = {author : Text; text : Text; timestamp : Nat};
+type NewLeadNote__960610034 = {author : Text; text : Text; timestamp : Nat};
+type NewLeadStatus__194002437 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type NewLeadStatus__640038664 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type NewLead__1064133015 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [NewLeadNote__612000522];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : NewLeadStatus__194002437;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type NewLead__2431064 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [NewLeadNote__960610034];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : NewLeadStatus__640038664;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type NewLead__715675456 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [LeadNote__562745474];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : LeadStatus__281545272;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type NewProject__582637145 =
+  {
+    additionalReviewerIds : [Nat];
+    approvalStatus : ApprovalStatus__857639232;
+    brandAssetsStatus : AssetStatus__516716777;
+    communicationObjective : Text;
+    deliveryDeadline : ?Int;
+    department : Text;
+    finalVideoLink : Text;
+    hubspotDealId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    intendedAudience : Text;
+    internalNotes : Text;
+    permissionStatus : NewCrmPermissionStatus__387146287;
+    primaryContactId : ?Nat;
+    productionStatus : ProductionStatus__1029233238;
+    publicationLocation : Text;
+    renewalDate : ?Int;
+    requiredStudentAction : Text;
+    reviewDeadline : ?Int;
+    revisionRound : Nat;
+    scriptStatus : ScriptStatus__236358262;
+    sourceMaterialLinks : [Text];
+    stage : ProjectStage__875196811;
+    title : Text;
+    videoTopic : Text
+  };
+type NewSiteSettings__1034129258 = {schedulingUrl : Text};
+type NewSiteSettings__252028546 =
+  {businessEmail : Text; businessPhone : Text; schedulingUrl : Text};
+type NewSiteSettings__582967074 = {schedulingUrl : Text};
+type NewSiteSettings__590958100 = {schedulingUrl : Text};
+type NewUserRole__106048918 = {#admin; #guest; #user};
+type NewUserRole__239076132 = {#admin; #guest; #user};
+type NewUserRole__311666350 = {#admin; #guest; #user};
+type NewsletterCampaign__1036696778 =
+  {
+    audience : AudienceSegment__1058857369;
+    campaignType : CampaignType__144686258;
+    content : Text;
+    externalCampaignId : Text;
+    id : Nat;
+    previewText : Text;
+    recipientCount : Nat;
+    scheduledDate : ?Int;
+    sentDate : ?Int;
+    status : CampaignStatus__83800273;
+    subject : Text;
+    title : Text
+  };
+type NewsletterCampaign__129921356 =
+  {
+    audience : AudienceSegment__231544386;
+    campaignType : CampaignType__894664166;
+    content : Text;
+    externalCampaignId : Text;
+    id : Nat;
+    previewText : Text;
+    recipientCount : Nat;
+    scheduledDate : ?Int;
+    sentDate : ?Int;
+    status : CampaignStatus__596818003;
+    subject : Text;
+    title : Text
+  };
+type NewsletterCampaign__26299085 =
+  {
+    audience : AudienceSegment__411843300;
+    campaignType : CampaignType__852142331;
+    content : Text;
+    externalCampaignId : Text;
+    id : Nat;
+    previewText : Text;
+    recipientCount : Nat;
+    scheduledDate : ?Int;
+    sentDate : ?Int;
+    status : CampaignStatus__701465028;
+    subject : Text;
+    title : Text
+  };
+type NewsletterCampaign__702063480 =
+  {
+    audience : AudienceSegment__514683133;
+    campaignType : CampaignType__673691907;
+    content : Text;
+    externalCampaignId : Text;
+    id : Nat;
+    previewText : Text;
+    recipientCount : Nat;
+    scheduledDate : ?Int;
+    sentDate : ?Int;
+    status : CampaignStatus__589901043;
+    subject : Text;
+    title : Text
+  };
+type NewsletterCampaign__998291673 =
+  {
+    audience : AudienceSegment__196655522;
+    campaignType : CampaignType__831633994;
+    content : Text;
+    externalCampaignId : Text;
+    id : Nat;
+    previewText : Text;
+    recipientCount : Nat;
+    scheduledDate : ?Int;
+    sentDate : ?Int;
+    status : CampaignStatus__45157025;
+    subject : Text;
+    title : Text
+  };
+type Node__279997185<K, V> =
+  {#internal : Internal__455405067<K, V>; #leaf : Leaf__114713147<K, V>};
+type OldAccessControlState__194638003 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, OldUserRole__67632746>
+  };
+type OldAccessControlState__234873245 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, OldUserRole__93974897>
+  };
+type OldAccessControlState__384711326 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, OldUserRole__583800614>
+  };
+type OldAccessControlState__507304596 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, OldUserRole__454040435>
+  };
+type OldAccessControlState__921874006 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__246123559<Principal, OldUserRole__96787577>
+  };
+type OldActor__161188624 =
+  {
+    var accessControlState : OldAccessControlState__921874006;
+    var leads : List__852723865<OldLead__112507061>;
+    var nextLeadId : {var value : Nat};
+    var settings : {var value : OldSiteSettings__565099677}
+  };
+type OldActor__273620299 = {};
+type OldActor__32145769 =
+  {
+    var accessControlState : OldAccessControlState__384711326;
+    var campaigns : List__852723865<NewsletterCampaign__1036696778>;
+    var caseStudies : List__852723865<OldCaseStudy__794163973>;
+    var communications : List__852723865<CommunicationRecord__170233483>;
+    var contacts : List__852723865<Contact__272074285>;
+    var emailProviderConfig : {var value : EmailProviderConfig__290508682};
+    var emailSettings : {var value : EmailSettings__486801394};
+    var hubSpotConfig : {var value : HubSpotConfig__335813153};
+    var institutions : List__852723865<Institution__865346100>;
+    var leads : List__852723865<OldLead__631774950>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<Project__591597801>;
+    var settings : {var value : OldSiteSettings__532364465}
+  };
+type OldActor__797743004 =
+  {
+    var accessControlState : OldAccessControlState__194638003;
+    var campaigns : List__852723865<NewsletterCampaign__26299085>;
+    var caseStudies : List__852723865<OldCaseStudy__304938024>;
+    var communications : List__852723865<CommunicationRecord__270215481>;
+    var contacts : List__852723865<Contact__179188661>;
+    var emailProviderConfig : {var value : EmailProviderConfig__472364415};
+    var emailSettings : {var value : EmailSettings__386305594};
+    var hubSpotConfig : {var value : HubSpotConfig__929229574};
+    var institutions : List__852723865<Institution__557357113>;
+    var leads : List__852723865<OldLead__980528619>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<Project__536128719>;
+    var settings : {var value : OldSiteSettings__405107901}
+  };
+type OldActor__844708376 =
+  {
+    var accessControlState : OldAccessControlState__234873245;
+    var campaigns : List__852723865<NewsletterCampaign__129921356>;
+    var caseStudies : List__852723865<OldCaseStudy__348742638>;
+    var communications : List__852723865<CommunicationRecord__43821214>;
+    var contacts : List__852723865<Contact__161590982>;
+    var emailProviderConfig : {var value : EmailProviderConfig__652587719};
+    var emailSettings : {var value : EmailSettings__773898334};
+    var hubSpotConfig : {var value : HubSpotConfig__871852663};
+    var institutions : List__852723865<Institution__790496970>;
+    var leads : List__852723865<OldLead__83894147>;
+    var nextCampaignId : {var value : Nat};
+    var nextCommunicationId : {var value : Nat};
+    var nextContactId : {var value : Nat};
+    var nextInstitutionId : {var value : Nat};
+    var nextLeadId : {var value : Nat};
+    var nextProjectId : {var value : Nat};
+    var projects : List__852723865<OldProject__81891030>;
+    var settings : {var value : OldSiteSettings__44868802}
+  };
+type OldActor__848467397 =
+  {
+    var accessControlState : OldAccessControlState__507304596;
+    var caseStudies : List__852723865<OldCaseStudy__162622162>;
+    var leads : List__852723865<OldLead__945527943>;
+    var nextLeadId : {var value : Nat};
+    var settings : {var value : OldSiteSettings__217575866}
+  };
+type OldCaseStudy__162622162 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : Text;
+    qualifiedResult : ?Text;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type OldCaseStudy__304938024 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : SitePermissionStatus__331166355;
+    qualifiedResult : ?Text;
+    qualifiedResultVerification : ClaimVerificationStatus__885916974;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type OldCaseStudy__348742638 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : Text;
+    qualifiedResult : ?Text;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type OldCaseStudy__794163973 =
+  {
+    client : Text;
+    communicationChallenge : Text;
+    department : Text;
+    deploymentLocation : Text;
+    description : Text;
+    id : Nat;
+    intendedAudience : Text;
+    publicationPermission : SitePermissionStatus__819261704;
+    qualifiedResult : ?Text;
+    qualifiedResultVerification : ClaimVerificationStatus__427461267;
+    sortOrder : Nat;
+    thumbnailUrl : Text;
+    transcript : Text;
+    videoPurpose : Text;
+    videoUrl : Text
+  };
+type OldCrmPermissionStatus__909099696 =
+  {#Denied; #Granted; #NotRequested; #Requested};
+type OldLeadNote__1003779723 = {author : Text; text : Text; timestamp : Nat};
+type OldLeadNote__180283841 = {author : Text; text : Text; timestamp : Nat};
+type OldLeadNote__321749552 = {author : Text; text : Text; timestamp : Nat};
+type OldLeadNote__854178821 = {author : Text; text : Text; timestamp : Nat};
+type OldLeadStatus__341248628 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type OldLeadStatus__440216516 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type OldLeadStatus__695117575 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type OldLeadStatus__837811703 =
+  {
+    #ActiveClient;
+    #Archived;
+    #ClosedNotPursued;
+    #ClosedWon;
+    #DecisionPending;
+    #DiscoveryScheduled;
+    #InitialReview;
+    #NewInquiry;
+    #ProposalInDevelopment;
+    #ProposalSent;
+    #QualifiedOpportunity
+  };
+type OldLead__112507061 =
+  {
+    email : Text;
+    id : Nat;
+    institution : Text;
+    message : Text;
+    name : Text;
+    role : Text;
+    submittedAt : Nat
+  };
+type OldLead__631774950 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [OldLeadNote__321749552];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : OldLeadStatus__341248628;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type OldLead__83894147 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [OldLeadNote__854178821];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : OldLeadStatus__837811703;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type OldLead__945527943 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [OldLeadNote__1003779723];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : OldLeadStatus__440216516;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type OldLead__980528619 =
+  {
+    accessibilityRequirements : Text;
+    additionalDetails : Text;
+    approximateVideoCount : Text;
+    archived : Bool;
+    assignee : ?Text;
+    budgetRange : Text;
+    communicationChallenge : Text;
+    convertedToProject : Bool;
+    currentCommunicationMethod : Text;
+    department : Text;
+    desiredCompletionDate : Text;
+    firstName : Text;
+    followUpDate : ?Int;
+    id : Nat;
+    institution : Text;
+    intendedStudentAudience : Text;
+    languageNeeds : Text;
+    lastName : Text;
+    marketingConsent : Bool;
+    notes : [OldLeadNote__180283841];
+    phone : Text;
+    privacyAcknowledgement : Bool;
+    processOrTopic : Text;
+    procurementRequirements : Text;
+    referenceNumber : Text;
+    referralSource : Text;
+    roleOrTitle : Text;
+    sourceMaterialLink : Text;
+    status : OldLeadStatus__695117575;
+    submittedAt : Nat;
+    workEmail : Text
+  };
+type OldProject__81891030 =
+  {
+    additionalReviewerIds : [Nat];
+    approvalStatus : ApprovalStatus__857639232;
+    brandAssetsStatus : AssetStatus__516716777;
+    communicationObjective : Text;
+    deliveryDeadline : ?Int;
+    department : Text;
+    finalVideoLink : Text;
+    hubspotDealId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    intendedAudience : Text;
+    internalNotes : Text;
+    permissionStatus : OldCrmPermissionStatus__909099696;
+    primaryContactId : ?Nat;
+    productionStatus : ProductionStatus__1029233238;
+    publicationLocation : Text;
+    renewalDate : ?Int;
+    requiredStudentAction : Text;
+    reviewDeadline : ?Int;
+    revisionRound : Nat;
+    scriptStatus : ScriptStatus__236358262;
+    sourceMaterialLinks : [Text];
+    stage : ProjectStage__875196811;
+    title : Text;
+    videoTopic : Text
+  };
+type OldSiteSettings__217575866 = {schedulingUrl : Text};
+type OldSiteSettings__405107901 = {schedulingUrl : Text};
+type OldSiteSettings__44868802 = {schedulingUrl : Text};
+type OldSiteSettings__532364465 = {schedulingUrl : Text};
+type OldSiteSettings__565099677 = {schedulingUrl : Text};
+type OldUserRole__454040435 = {#admin; #guest; #user};
+type OldUserRole__583800614 = {#admin; #guest; #user};
+type OldUserRole__67632746 = {#admin; #guest; #user};
+type OldUserRole__93974897 = {#admin; #guest; #user};
+type OldUserRole__96787577 = {#admin; #guest; #user};
+type PermissionStatus__263696352 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type PermissionStatus__323583014 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type PermissionStatus__565473378 =
+  {#Denied; #Granted; #NotRequested; #Requested};
+type ProductionStatus__1029233238 =
+  {#Finalized; #InClientReview; #InProduction; #NotStarted; #Revising};
+type ProductionStatus__161939130 =
+  {#Finalized; #InClientReview; #InProduction; #NotStarted; #Revising};
+type ProductionStatus__506664398 =
+  {#Finalized; #InClientReview; #InProduction; #NotStarted; #Revising};
+type ProductionStatus__657105567 =
+  {#Finalized; #InClientReview; #InProduction; #NotStarted; #Revising};
+type ProductionStatus__835811029 =
+  {#Finalized; #InClientReview; #InProduction; #NotStarted; #Revising};
+type ProjectStage__545434448 =
+  {
+    #Archived;
+    #ClientScriptReview;
+    #ClientVideoReview;
+    #Delivered;
+    #FinalApproval;
+    #Intake;
+    #Production;
+    #Published;
+    #Revision;
+    #ScriptDevelopment;
+    #SourceMaterialsReceived;
+    #SourceMaterialsRequested;
+    #UpdateOrRenewalDue
+  };
+type ProjectStage__548712524 =
+  {
+    #Archived;
+    #ClientScriptReview;
+    #ClientVideoReview;
+    #Delivered;
+    #FinalApproval;
+    #Intake;
+    #Production;
+    #Published;
+    #Revision;
+    #ScriptDevelopment;
+    #SourceMaterialsReceived;
+    #SourceMaterialsRequested;
+    #UpdateOrRenewalDue
+  };
+type ProjectStage__696895048 =
+  {
+    #Archived;
+    #ClientScriptReview;
+    #ClientVideoReview;
+    #Delivered;
+    #FinalApproval;
+    #Intake;
+    #Production;
+    #Published;
+    #Revision;
+    #ScriptDevelopment;
+    #SourceMaterialsReceived;
+    #SourceMaterialsRequested;
+    #UpdateOrRenewalDue
+  };
+type ProjectStage__875196811 =
+  {
+    #Archived;
+    #ClientScriptReview;
+    #ClientVideoReview;
+    #Delivered;
+    #FinalApproval;
+    #Intake;
+    #Production;
+    #Published;
+    #Revision;
+    #ScriptDevelopment;
+    #SourceMaterialsReceived;
+    #SourceMaterialsRequested;
+    #UpdateOrRenewalDue
+  };
+type ProjectStage__93422574 =
+  {
+    #Archived;
+    #ClientScriptReview;
+    #ClientVideoReview;
+    #Delivered;
+    #FinalApproval;
+    #Intake;
+    #Production;
+    #Published;
+    #Revision;
+    #ScriptDevelopment;
+    #SourceMaterialsReceived;
+    #SourceMaterialsRequested;
+    #UpdateOrRenewalDue
+  };
+type Project__536128719 =
+  {
+    additionalReviewerIds : [Nat];
+    approvalStatus : ApprovalStatus__364770267;
+    brandAssetsStatus : AssetStatus__482767589;
+    communicationObjective : Text;
+    deliveryDeadline : ?Int;
+    department : Text;
+    finalVideoLink : Text;
+    hubspotDealId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    intendedAudience : Text;
+    internalNotes : Text;
+    permissionStatus : CrmPermissionStatus__92064305;
+    primaryContactId : ?Nat;
+    productionStatus : ProductionStatus__161939130;
+    publicationLocation : Text;
+    renewalDate : ?Int;
+    requiredStudentAction : Text;
+    reviewDeadline : ?Int;
+    revisionRound : Nat;
+    scriptStatus : ScriptStatus__388369368;
+    sourceMaterialLinks : [Text];
+    stage : ProjectStage__93422574;
+    title : Text;
+    videoTopic : Text
+  };
+type Project__575928029 =
+  {
+    additionalReviewerIds : [Nat];
+    approvalStatus : ApprovalStatus__168584935;
+    brandAssetsStatus : AssetStatus__586045922;
+    communicationObjective : Text;
+    deliveryDeadline : ?Int;
+    department : Text;
+    finalVideoLink : Text;
+    hubspotDealId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    intendedAudience : Text;
+    internalNotes : Text;
+    permissionStatus : PermissionStatus__565473378;
+    primaryContactId : ?Nat;
+    productionStatus : ProductionStatus__506664398;
+    publicationLocation : Text;
+    renewalDate : ?Int;
+    requiredStudentAction : Text;
+    reviewDeadline : ?Int;
+    revisionRound : Nat;
+    scriptStatus : ScriptStatus__888906849;
+    sourceMaterialLinks : [Text];
+    stage : ProjectStage__545434448;
+    title : Text;
+    videoTopic : Text
+  };
+type Project__591597801 =
+  {
+    additionalReviewerIds : [Nat];
+    approvalStatus : ApprovalStatus__770348582;
+    brandAssetsStatus : AssetStatus__713883527;
+    communicationObjective : Text;
+    deliveryDeadline : ?Int;
+    department : Text;
+    finalVideoLink : Text;
+    hubspotDealId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    intendedAudience : Text;
+    internalNotes : Text;
+    permissionStatus : CrmPermissionStatus__65020432;
+    primaryContactId : ?Nat;
+    productionStatus : ProductionStatus__657105567;
+    publicationLocation : Text;
+    renewalDate : ?Int;
+    requiredStudentAction : Text;
+    reviewDeadline : ?Int;
+    revisionRound : Nat;
+    scriptStatus : ScriptStatus__557490375;
+    sourceMaterialLinks : [Text];
+    stage : ProjectStage__696895048;
+    title : Text;
+    videoTopic : Text
+  };
+type Project__979132075 =
+  {
+    additionalReviewerIds : [Nat];
+    approvalStatus : ApprovalStatus__480359303;
+    brandAssetsStatus : AssetStatus__331381592;
+    communicationObjective : Text;
+    deliveryDeadline : ?Int;
+    department : Text;
+    finalVideoLink : Text;
+    hubspotDealId : ?Text;
+    id : Nat;
+    institutionId : Nat;
+    intendedAudience : Text;
+    internalNotes : Text;
+    permissionStatus : PermissionStatus__323583014;
+    primaryContactId : ?Nat;
+    productionStatus : ProductionStatus__835811029;
+    publicationLocation : Text;
+    renewalDate : ?Int;
+    requiredStudentAction : Text;
+    reviewDeadline : ?Int;
+    revisionRound : Nat;
+    scriptStatus : ScriptStatus__33599869;
+    sourceMaterialLinks : [Text];
+    stage : ProjectStage__548712524;
+    title : Text;
+    videoTopic : Text
+  };
+type ScriptStatus__236358262 =
+  {#Approved; #Drafting; #InClientReview; #NotRequired; #NotStarted};
+type ScriptStatus__33599869 =
+  {#Approved; #Drafting; #InClientReview; #NotRequired; #NotStarted};
+type ScriptStatus__388369368 =
+  {#Approved; #Drafting; #InClientReview; #NotRequired; #NotStarted};
+type ScriptStatus__557490375 =
+  {#Approved; #Drafting; #InClientReview; #NotRequired; #NotStarted};
+type ScriptStatus__888906849 =
+  {#Approved; #Drafting; #InClientReview; #NotRequired; #NotStarted};
+type SitePermissionStatus__153491766 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type SitePermissionStatus__331166355 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type SitePermissionStatus__819261704 =
+  {
+    #Approved;
+    #ApprovedWithConditions;
+    #Expired;
+    #NotRequested;
+    #Requested;
+    #Revoked
+  };
+type SiteSettings__304727428 =
+  {businessEmail : Text; businessPhone : Text; schedulingUrl : Text};
+type SiteSettings__558131081 = {schedulingUrl : Text};
+type UserRole__362589967 = {#admin; #guest; #user};
+type UserRole__686137147 = {#admin; #guest; #user};
+{
+  "20260722_222000" : (_old : OldActor__273620299) -> NewActor__190489441;
+  "20260722_223000" : (old : OldActor__161188624) -> NewActor__439898223;
+  "20260722_224000" : (old : OldActor__848467397) -> NewActor__765936732;
+  "20260722_225000" : (old : OldActor__844708376) -> NewActor__286372952;
+  "20260723_000000" : (old : OldActor__797743004) -> NewActor__1047215954;
+  "20260723_010000" : (old : OldActor__32145769) -> NewActor__782698806
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__246123559<Principal, UserRole__686137147>
+    };
+  stable campaigns :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?NewsletterCampaign__998291673]];
+      var elementIndex : Nat__93962160
+    };
+  stable caseStudies :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?CaseStudy__128888128]];
+      var elementIndex : Nat__93962160
+    };
+  stable communications :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?CommunicationRecord__775930355]];
+      var elementIndex : Nat__93962160
+    };
+  stable contacts :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?Contact__569657816]];
+      var elementIndex : Nat__93962160
+    };
+  stable emailProviderConfig : {var value : EmailProviderConfig__640943357};
+  stable emailSettings : {var value : EmailSettings__405965504};
+  stable hubSpotConfig : {var value : HubSpotConfig__326449057};
+  stable institutions :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?Institution__270165854]];
+      var elementIndex : Nat__93962160
+    };
+  stable leads :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?Lead__594915912]];
+      var elementIndex : Nat__93962160
+    };
+  stable nextCampaignId : {var value : Nat};
+  stable nextCommunicationId : {var value : Nat};
+  stable nextContactId : {var value : Nat};
+  stable nextInstitutionId : {var value : Nat};
+  stable nextLeadId : {var value : Nat};
+  stable nextProjectId : {var value : Nat};
+  stable projects :
+    {
+      var blockIndex : Nat__93962160;
+      var blocks : [var [var ?Project__979132075]];
+      var elementIndex : Nat__93962160
+    };
+  stable settings : {var value : SiteSettings__304727428}
+};

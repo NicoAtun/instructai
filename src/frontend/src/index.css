@@ -1,0 +1,326 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", "Georgia", "Times New Roman", serif;
+    --font-body: "Source Sans 3", "Inter", system-ui, -apple-system, "Segoe UI",
+      sans-serif;
+    --font-mono: "JetBrains Mono", "SFMono-Regular", "Menlo", "Consolas",
+      monospace;
+    --radius: 0.5rem;
+
+    /* Brand: Navy #102A43, Blue #2563EB, Light bg #F8FAFC, Dark text #0F172A, Supporting #475569 */
+    --background: 0.98 0.003 247;
+    --foreground: 0.21 0.04 264;
+    --card: 1.0 0 0;
+    --card-foreground: 0.21 0.04 264;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.21 0.04 264;
+
+    --primary: 0.32 0.08 257;
+    --primary-foreground: 0.98 0.003 247;
+
+    --secondary: 0.96 0.01 247;
+    --secondary-foreground: 0.32 0.08 257;
+    --muted: 0.96 0.008 247;
+    --muted-foreground: 0.45 0.03 256;
+
+    --accent: 0.55 0.19 256;
+    --accent-foreground: 0.98 0.003 247;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --success: 0.6 0.13 150;
+    --success-foreground: 0.98 0 0;
+    --warning: 0.75 0.16 70;
+    --warning-foreground: 0.21 0.04 264;
+
+    --border: 0.92 0.008 247;
+    --input: 0.92 0.008 247;
+    --ring: 0.55 0.19 256;
+
+    --chart-1: 0.32 0.08 257;
+    --chart-2: 0.55 0.19 256;
+    --chart-3: 0.6 0.13 150;
+    --chart-4: 0.75 0.16 70;
+    --chart-5: 0.45 0.03 256;
+
+    --sidebar: 0.97 0.006 247;
+    --sidebar-foreground: 0.21 0.04 264;
+    --sidebar-primary: 0.32 0.08 257;
+    --sidebar-primary-foreground: 0.98 0.003 247;
+    --sidebar-accent: 0.94 0.012 247;
+    --sidebar-accent-foreground: 0.32 0.08 257;
+    --sidebar-border: 0.9 0.008 247;
+    --sidebar-ring: 0.55 0.19 256;
+
+    /* Admin density layer — extends Editorial Academic for CRUD surfaces */
+    --info: 0.55 0.13 245;
+    --info-foreground: 0.98 0.003 247;
+
+    --stage-track: 0.92 0.008 247;
+    --stage-complete: 0.32 0.08 257;
+    --stage-current: 0.55 0.19 256;
+    --stage-pending: 0.88 0.01 247;
+    --stage-complete-foreground: 0.98 0.003 247;
+    --stage-current-foreground: 0.98 0.003 247;
+    --stage-pending-foreground: 0.45 0.03 256;
+
+    --alert-urgent: 0.55 0.22 25;
+    --alert-urgent-foreground: 0.98 0 0;
+    --alert-soon: 0.75 0.16 70;
+    --alert-soon-foreground: 0.21 0.04 264;
+    --alert-future: 0.92 0.01 247;
+    --alert-future-foreground: 0.45 0.03 256;
+
+    --row-hover: 0.97 0.012 257;
+    --row-stripe: 0.985 0.004 247;
+    --table-border: 0.94 0.006 247;
+
+    --admin-active: 0.32 0.08 257;
+    --admin-active-foreground: 0.98 0.003 247;
+    --admin-active-indicator: 0.55 0.19 256;
+
+    --gradient-subtle: linear-gradient(
+      180deg,
+      oklch(0.98 0.003 247) 0%,
+      oklch(0.96 0.008 247) 100%
+    );
+    --gradient-primary: linear-gradient(
+      135deg,
+      oklch(0.32 0.08 257) 0%,
+      oklch(0.45 0.12 257) 100%
+    );
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 0.18 0.03 257;
+    --foreground: 0.95 0.005 247;
+    --card: 0.22 0.03 257;
+    --card-foreground: 0.95 0.005 247;
+    --popover: 0.22 0.03 257;
+    --popover-foreground: 0.95 0.005 247;
+
+    --primary: 0.62 0.17 256;
+    --primary-foreground: 0.15 0.03 257;
+
+    --secondary: 0.27 0.03 257;
+    --secondary-foreground: 0.92 0.006 247;
+    --muted: 0.25 0.025 257;
+    --muted-foreground: 0.68 0.02 247;
+
+    --accent: 0.62 0.17 256;
+    --accent-foreground: 0.15 0.03 257;
+
+    --destructive: 0.65 0.2 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --success: 0.62 0.14 150;
+    --success-foreground: 0.15 0.03 257;
+    --warning: 0.78 0.16 70;
+    --warning-foreground: 0.18 0.03 257;
+
+    --border: 0.3 0.025 257;
+    --input: 0.3 0.025 257;
+    --ring: 0.62 0.17 256;
+
+    --chart-1: 0.62 0.17 256;
+    --chart-2: 0.62 0.14 150;
+    --chart-3: 0.78 0.16 70;
+    --chart-4: 0.55 0.2 304;
+    --chart-5: 0.68 0.02 247;
+
+    --sidebar: 0.22 0.03 257;
+    --sidebar-foreground: 0.95 0.005 247;
+    --sidebar-primary: 0.62 0.17 256;
+    --sidebar-primary-foreground: 0.15 0.03 257;
+    --sidebar-accent: 0.27 0.03 257;
+    --sidebar-accent-foreground: 0.92 0.006 247;
+    --sidebar-border: 0.3 0.025 257;
+    --sidebar-ring: 0.62 0.17 256;
+
+    /* Admin density layer — dark mode parity */
+    --info: 0.62 0.14 245;
+    --info-foreground: 0.15 0.03 257;
+
+    --stage-track: 0.3 0.025 257;
+    --stage-complete: 0.62 0.17 256;
+    --stage-current: 0.68 0.16 256;
+    --stage-pending: 0.35 0.025 257;
+    --stage-complete-foreground: 0.15 0.03 257;
+    --stage-current-foreground: 0.15 0.03 257;
+    --stage-pending-foreground: 0.68 0.02 247;
+
+    --alert-urgent: 0.65 0.2 25;
+    --alert-urgent-foreground: 0.98 0 0;
+    --alert-soon: 0.78 0.16 70;
+    --alert-soon-foreground: 0.18 0.03 257;
+    --alert-future: 0.3 0.025 257;
+    --alert-future-foreground: 0.68 0.02 247;
+
+    --row-hover: 0.27 0.03 257;
+    --row-stripe: 0.235 0.028 257;
+    --table-border: 0.32 0.025 257;
+
+    --admin-active: 0.62 0.17 256;
+    --admin-active-foreground: 0.15 0.03 257;
+    --admin-active-indicator: 0.68 0.16 256;
+
+    --gradient-subtle: linear-gradient(
+      180deg,
+      oklch(0.18 0.03 257) 0%,
+      oklch(0.22 0.03 257) 100%
+    );
+    --gradient-primary: linear-gradient(
+      135deg,
+      oklch(0.32 0.08 257) 0%,
+      oklch(0.5 0.14 256) 100%
+    );
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  .bg-gradient-subtle {
+    background-image: var(--gradient-subtle);
+  }
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  /* Admin density utilities — extend Editorial Academic for CRUD surfaces */
+  .text-tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+  .pipeline-track {
+    background-color: oklch(var(--stage-track));
+  }
+  .row-stripe:nth-child(even) {
+    background-color: oklch(var(--row-stripe));
+  }
+  .row-hover:hover {
+    background-color: oklch(var(--row-hover));
+  }
+  .table-grid {
+    border-color: oklch(var(--table-border));
+  }
+  .animate-pulse-soft {
+    animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  /* Accessibility — skip-to-content link */
+  .skip-to-content {
+    position: absolute;
+    left: 0.5rem;
+    top: -3rem;
+    z-index: 100;
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius);
+    background-color: oklch(var(--primary));
+    color: oklch(var(--primary-foreground));
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-decoration: none;
+    transition: top 0.15s ease-in-out;
+  }
+  .skip-to-content:focus-visible {
+    top: 0.5rem;
+    outline: 2px solid oklch(var(--ring));
+    outline-offset: 2px;
+  }
+
+  /* Accessibility — minimum 44x44px touch targets on mobile interactive
+     elements. Apply via min-h-touch-44 / min-w-touch-44; desktop resets to 0
+     so dense admin surfaces keep their compact density. */
+  .min-h-touch-44 {
+    min-height: 44px;
+  }
+  .min-w-touch-44 {
+    min-width: 44px;
+  }
+  @media (min-width: 768px) {
+    .min-h-touch-44 {
+      min-height: 0;
+    }
+    .min-w-touch-44 {
+      min-width: 0;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Accessibility — reduced motion
+ * ---------------------------------------------------------------------------
+ *
+ * Disables non-essential animations (fade-up, pulse-soft, accordion
+ * transitions, and motion-based entrance animations) for users who prefer
+ * reduced motion. Essential transitions (e.g. focus rings, color shifts on
+ * hover) remain, but transform/opacity entrance animations are removed.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+  .skip-to-content {
+    transition: none !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Accessibility — horizontal overflow safeguards on mobile
+ * ---------------------------------------------------------------------------
+ *
+ * Prevents content, tables, and media from producing horizontal overflow on
+ * mobile viewports. Tables scroll horizontally within their own container
+ * rather than the page.
+ */
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+img,
+video,
+svg,
+canvas {
+  max-width: 100%;
+  height: auto;
+}

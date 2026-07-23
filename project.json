@@ -1,0 +1,19 @@
+{
+  "overview": "InstructAI is a higher-education explainer-video service marketing site with public pages, lead capture, admin CRM, and editable business contact settings.",
+  "features": [
+    "Public marketing pages for an explainer-video service",
+    "Lead capture and contact form",
+    "Admin area with lead, institution, contact, and project management",
+    "Editable business email and site contact settings",
+    "Newsletter and CRM integrations",
+    "Client permissions and claims verification"
+  ],
+  "category": "marketing-site",
+  "tags": [
+    "marketing",
+    "education",
+    "crm",
+    "contact-management"
+  ],
+  "last_updated": "2026-07-23T00:26:53.785Z"
+}

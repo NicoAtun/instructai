@@ -1,0 +1,568 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type SiteSettings = 
+ record {
+   businessEmail: text;
+   businessPhone: text;
+   schedulingUrl: text;
+ };
+type ScriptStatus = 
+ variant {
+   Approved;
+   Drafting;
+   InClientReview;
+   NotRequired;
+   NotStarted;
+ };
+type Result__1 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type ProjectStage = 
+ variant {
+   Archived;
+   ClientScriptReview;
+   ClientVideoReview;
+   Delivered;
+   FinalApproval;
+   Intake;
+   Production;
+   Published;
+   Revision;
+   ScriptDevelopment;
+   SourceMaterialsReceived;
+   SourceMaterialsRequested;
+   UpdateOrRenewalDue;
+ };
+type ProjectInput = 
+ record {
+   additionalReviewerIds: vec nat;
+   approvalStatus: ApprovalStatus;
+   brandAssetsStatus: AssetStatus;
+   communicationObjective: text;
+   deliveryDeadline: opt int;
+   department: text;
+   finalVideoLink: text;
+   institutionId: nat;
+   intendedAudience: text;
+   internalNotes: text;
+   permissionStatus: PermissionStatus;
+   primaryContactId: opt nat;
+   productionStatus: ProductionStatus;
+   publicationLocation: text;
+   renewalDate: opt int;
+   requiredStudentAction: text;
+   reviewDeadline: opt int;
+   revisionRound: nat;
+   scriptStatus: ScriptStatus;
+   sourceMaterialLinks: vec text;
+   stage: ProjectStage;
+   title: text;
+   videoTopic: text;
+ };
+type Project = 
+ record {
+   additionalReviewerIds: vec nat;
+   approvalStatus: ApprovalStatus;
+   brandAssetsStatus: AssetStatus;
+   communicationObjective: text;
+   deliveryDeadline: opt int;
+   department: text;
+   finalVideoLink: text;
+   hubspotDealId: opt text;
+   id: nat;
+   institutionId: nat;
+   intendedAudience: text;
+   internalNotes: text;
+   permissionStatus: PermissionStatus;
+   primaryContactId: opt nat;
+   productionStatus: ProductionStatus;
+   publicationLocation: text;
+   renewalDate: opt int;
+   requiredStudentAction: text;
+   reviewDeadline: opt int;
+   revisionRound: nat;
+   scriptStatus: ScriptStatus;
+   sourceMaterialLinks: vec text;
+   stage: ProjectStage;
+   title: text;
+   videoTopic: text;
+ };
+type ProductionStatus = 
+ variant {
+   Finalized;
+   InClientReview;
+   InProduction;
+   NotStarted;
+   Revising;
+ };
+type PermissionStatus = 
+ variant {
+   Approved;
+   ApprovedWithConditions;
+   Expired;
+   NotRequested;
+   Requested;
+   Revoked;
+ };
+type NewsletterCampaignInput = 
+ record {
+   audience: AudienceSegment;
+   campaignType: CampaignType;
+   content: text;
+   externalCampaignId: text;
+   previewText: text;
+   scheduledDate: opt int;
+   status: CampaignStatus;
+   subject: text;
+   title: text;
+ };
+type NewsletterCampaign = 
+ record {
+   audience: AudienceSegment;
+   campaignType: CampaignType;
+   content: text;
+   externalCampaignId: text;
+   id: nat;
+   previewText: text;
+   recipientCount: nat;
+   scheduledDate: opt int;
+   sentDate: opt int;
+   status: CampaignStatus;
+   subject: text;
+   title: text;
+ };
+type LeadStatus = 
+ variant {
+   ActiveClient;
+   Archived;
+   ClosedNotPursued;
+   ClosedWon;
+   DecisionPending;
+   DiscoveryScheduled;
+   InitialReview;
+   NewInquiry;
+   ProposalInDevelopment;
+   ProposalSent;
+   QualifiedOpportunity;
+ };
+type LeadNote = 
+ record {
+   author: text;
+   "text": text;
+   timestamp: nat;
+ };
+type LeadInput = 
+ record {
+   accessibilityRequirements: text;
+   additionalDetails: text;
+   approximateVideoCount: text;
+   budgetRange: text;
+   communicationChallenge: text;
+   currentCommunicationMethod: text;
+   department: text;
+   desiredCompletionDate: text;
+   firstName: text;
+   institution: text;
+   intendedStudentAudience: text;
+   languageNeeds: text;
+   lastName: text;
+   marketingConsent: bool;
+   phone: text;
+   privacyAcknowledgement: bool;
+   processOrTopic: text;
+   procurementRequirements: text;
+   referralSource: text;
+   roleOrTitle: text;
+   sourceMaterialLink: text;
+   workEmail: text;
+ };
+type Lead = 
+ record {
+   accessibilityRequirements: text;
+   additionalDetails: text;
+   approximateVideoCount: text;
+   archived: bool;
+   assignee: opt text;
+   budgetRange: text;
+   communicationChallenge: text;
+   convertedToProject: bool;
+   currentCommunicationMethod: text;
+   department: text;
+   desiredCompletionDate: text;
+   firstName: text;
+   followUpDate: opt int;
+   id: nat;
+   institution: text;
+   intendedStudentAudience: text;
+   languageNeeds: text;
+   lastName: text;
+   marketingConsent: bool;
+   notes: vec LeadNote;
+   phone: text;
+   privacyAcknowledgement: bool;
+   processOrTopic: text;
+   procurementRequirements: text;
+   referenceNumber: text;
+   referralSource: text;
+   roleOrTitle: text;
+   sourceMaterialLink: text;
+   status: LeadStatus;
+   submittedAt: nat;
+   workEmail: text;
+ };
+type InstitutionType = 
+ variant {
+   College;
+   CommunityCollege;
+   GovernmentAgency;
+   K12;
+   Nonprofit;
+   Other;
+   ResearchInstitute;
+   University;
+ };
+type InstitutionInput = 
+ record {
+   activeClient: bool;
+   institutionType: InstitutionType;
+   location: text;
+   name: text;
+   notes: text;
+   website: text;
+ };
+type Institution = 
+ record {
+   activeClient: bool;
+   completedProjectIds: vec nat;
+   currentProjectIds: vec nat;
+   hubspotId: opt text;
+   id: nat;
+   institutionType: InstitutionType;
+   location: text;
+   name: text;
+   notes: text;
+   website: text;
+ };
+type HubSpotSyncResult = 
+ record {
+   message: text;
+   recordId: opt text;
+   success: bool;
+ };
+type HubSpotConfig = 
+ record {
+   apiKey: text;
+   enabled: bool;
+   lastSyncAt: opt int;
+   portalId: text;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type EmailSettings = 
+ record {
+   generalInquiryEmail: text;
+   primaryEmail: text;
+   projectEmail: text;
+   proposalEmail: text;
+   replyToAddress: text;
+   senderDisplayName: text;
+ };
+type EmailProviderConfig = 
+ record {
+   apiKey: text;
+   configured: bool;
+   fromDomain: text;
+   provider: text;
+ };
+type EmailFunction = 
+ variant {
+   InternalNewLeadNotification;
+   NewsletterConfirmation;
+   ProjectIntakeConfirmation;
+   ProjectStatusNotification;
+   TestEmail;
+   VisitorInquiryConfirmation;
+ };
+type EmailDispatchResult = 
+ record {
+   configured: bool;
+   delivered: bool;
+   message: text;
+ };
+type ContactInput = 
+ record {
+   communicationPreference: CommunicationPreference;
+   department: text;
+   email: text;
+   institutionId: nat;
+   lastContact: opt int;
+   marketingConsent: bool;
+   name: text;
+   nextFollowUp: opt int;
+   notes: text;
+   phone: text;
+   title: text;
+   unsubscribed: bool;
+ };
+type Contact = 
+ record {
+   communicationPreference: CommunicationPreference;
+   department: text;
+   email: text;
+   hubspotId: opt text;
+   id: nat;
+   institutionId: nat;
+   lastContact: opt int;
+   marketingConsent: bool;
+   name: text;
+   nextFollowUp: opt int;
+   notes: text;
+   phone: text;
+   title: text;
+   unsubscribed: bool;
+ };
+type CommunicationRecord = 
+ record {
+   channel: CommunicationChannel;
+   contactId: opt nat;
+   date: int;
+   followUpDate: opt int;
+   followUpRequired: bool;
+   id: nat;
+   institutionId: opt nat;
+   relatedLeadId: opt nat;
+   relatedProjectId: opt nat;
+   subject: text;
+   summary: text;
+ };
+type CommunicationPreference = 
+ variant {
+   Email;
+   InPerson;
+   NoPreference;
+   Phone;
+   VideoMeeting;
+ };
+type CommunicationInput = 
+ record {
+   channel: CommunicationChannel;
+   contactId: opt nat;
+   date: int;
+   followUpDate: opt int;
+   followUpRequired: bool;
+   institutionId: opt nat;
+   relatedLeadId: opt nat;
+   relatedProjectId: opt nat;
+   subject: text;
+   summary: text;
+ };
+type CommunicationChannel = 
+ variant {
+   Email;
+   InPersonMeeting;
+   Other;
+   Phone;
+   Proposal;
+   VideoMeeting;
+ };
+type ClaimVerificationStatus = 
+ variant {
+   ClientReported;
+   ClientVerified;
+   InternallyVerified;
+   ThirdPartyVerified;
+   Unverified;
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+type CaseStudy = 
+ record {
+   client: text;
+   communicationChallenge: text;
+   department: text;
+   deploymentLocation: text;
+   description: text;
+   id: nat;
+   intendedAudience: text;
+   publicationPermission: PermissionStatus;
+   qualifiedResult: opt text;
+   qualifiedResultVerification: ClaimVerificationStatus;
+   sortOrder: nat;
+   thumbnailUrl: text;
+   transcript: text;
+   videoPurpose: text;
+   videoUrl: text;
+ };
+type CampaignType = 
+ variant {
+   AccessibilityGuidance;
+   AnnualVideoUpdateReminder;
+   CaseStudy;
+   CommunicationPlanningResource;
+   NewVideoExample;
+   SemesterPlanningReminder;
+   ServiceAnnouncement;
+ };
+type CampaignStatus = 
+ variant {
+   Archived;
+   Draft;
+   Ready;
+   Scheduled;
+   Sent;
+ };
+type AudienceSegment = 
+ variant {
+   CurrentClients;
+   FormerClients;
+   MarketingSubscribers;
+   ProfessionalNetwork;
+   ProspectiveClients;
+ };
+type AudienceExportRow = 
+ record {
+   contactId: nat;
+   email: text;
+   institutionName: text;
+   name: text;
+   segment: AudienceSegment;
+ };
+type AudienceExportResult = 
+ record {
+   excluded: nat;
+   rows: vec AudienceExportRow;
+ };
+type AssetStatus = 
+ variant {
+   NotRequested;
+   NotRequired;
+   Received;
+   Requested;
+ };
+type ApprovalStatus = 
+ variant {
+   Approved;
+   ChangesRequested;
+   InReview;
+   Pending;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result__1);
+  _internet_identity_sign_in_start: () -> (blob);
+  addCampaign: (input: NewsletterCampaignInput) -> (NewsletterCampaign);
+  addCommunication: (input: CommunicationInput) -> (CommunicationRecord);
+  addContact: (input: ContactInput) -> (Contact);
+  addInstitution: (input: InstitutionInput) -> (Institution);
+  addLeadNote: (leadId: nat, noteText: text) -> (Lead);
+  addProject: (input: ProjectInput) -> (Project);
+  archiveCampaign: (id: nat) -> (NewsletterCampaign);
+  archiveLead: (leadId: nat) -> (Lead);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  assignLead: (leadId: nat, assignee: opt text) -> (Lead);
+  convertLeadToProject: (leadId: nat) -> (Lead);
+  createHubSpotDeal: (projectId: nat) -> (HubSpotSyncResult);
+  dispatchEmail: ("func": EmailFunction, recipient: text, payload: text) ->
+   (EmailDispatchResult);
+  execute: (qJson: text) -> (Result) query;
+  exportAudience: (segment: AudienceSegment) -> (AudienceExportResult);
+  getCallerUserRole: () -> (UserRole) query;
+  getCampaign: (id: nat) -> (opt NewsletterCampaign);
+  getCaseStudy: (caseStudyId: nat) -> (opt CaseStudy) query;
+  getCaseStudyAdmin: (caseStudyId: nat) -> (opt CaseStudy);
+  getContact: (id: nat) -> (opt Contact);
+  getEmailProviderConfig: () -> (EmailProviderConfig);
+  getEmailSettings: () -> (EmailSettings);
+  getHubSpotConfig: () -> (HubSpotConfig);
+  getInstitution: (id: nat) -> (opt Institution);
+  getLead: (leadId: nat) -> (opt Lead);
+  getProject: (id: nat) -> (opt Project);
+  getSiteSettings: () -> (SiteSettings) query;
+  isCallerAdmin: () -> (bool) query;
+  listCampaigns: () -> (vec NewsletterCampaign);
+  listCaseStudies: () -> (vec CaseStudy) query;
+  listCaseStudiesAdmin: () -> (vec CaseStudy);
+  listCommunications: () -> (vec CommunicationRecord);
+  listCommunicationsByContact: (contactId: nat) -> (vec CommunicationRecord);
+  listCommunicationsByInstitution: (institutionId: nat) ->
+   (vec CommunicationRecord);
+  listCommunicationsByProject: (projectId: nat) -> (vec CommunicationRecord);
+  listContacts: () -> (vec Contact);
+  listContactsByInstitution: (institutionId: nat) -> (vec Contact);
+  listInstitutions: () -> (vec Institution);
+  listLeads: () -> (vec Lead);
+  listProjects: () -> (vec Project);
+  listProjectsApproachingDeadlines: (windowDays: nat) -> (vec Project);
+  listProjectsByInstitution: (institutionId: nat) -> (vec Project);
+  markCampaignSent: (id: nat, recipientCount: nat) -> (NewsletterCampaign);
+  retryContactSync: (contactId: nat) -> (HubSpotSyncResult);
+  retryInstitutionSync: (institutionId: nat) -> (HubSpotSyncResult);
+  saveEmailProviderConfig: (newConfig: EmailProviderConfig) ->
+   (EmailProviderConfig);
+  saveEmailSettings: (newSettings: EmailSettings) -> (EmailSettings);
+  saveHubSpotConfig: (newConfig: HubSpotConfig) -> (HubSpotConfig);
+  saveSiteSettings: (newSettings: SiteSettings) -> (SiteSettings);
+  schema: () -> (text) query;
+  setCaseStudyPublicationPermission: (caseStudyId: nat, permission:
+   PermissionStatus) -> (CaseStudy);
+  setCaseStudyQualifiedResultVerification: (caseStudyId: nat, verification:
+   ClaimVerificationStatus) -> (CaseStudy);
+  setContactMarketingConsent: (id: nat, consent: bool) -> (Contact);
+  setContactUnsubscribed: (id: nat, unsubscribed: bool) -> (Contact);
+  setLeadFollowUpDate: (leadId: nat, followUpDate: opt int) -> (Lead);
+  setProjectStage: (id: nat, stage: ProjectStage) -> (Project);
+  submitLead: (input: LeadInput) -> (Lead);
+  syncContactToHubSpot: (contactId: nat) -> (HubSpotSyncResult);
+  syncInstitutionToHubSpot: (institutionId: nat) -> (HubSpotSyncResult);
+  updateCampaign: (id: nat, input: NewsletterCampaignInput) ->
+   (NewsletterCampaign);
+  updateContact: (id: nat, input: ContactInput) -> (Contact);
+  updateHubSpotDealStage: (projectId: nat, newStage: text) ->
+   (HubSpotSyncResult);
+  updateInstitution: (id: nat, input: InstitutionInput) -> (Institution);
+  updateLeadStatus: (leadId: nat, status: LeadStatus) -> (Lead);
+  updateProject: (id: nat, input: ProjectInput) -> (Project);
+}
