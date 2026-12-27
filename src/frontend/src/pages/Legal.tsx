@@ -89,7 +89,7 @@ function LegalTabs() {
             role="tab"
             id={`legal-tab-${tab.id}`}
             aria-selected={selected}
-            aria-controls={`legal-panel-${tab.id}`}
+            aria-controls={selected ? `legal-panel-${tab.id}` : undefined}
             tabIndex={selected ? 0 : -1}
             data-ocid={`legal.tab.${tab.id}`}
             className={cn(
@@ -211,11 +211,11 @@ export function Privacy() {
       sections={[
         {
           heading: "Information we collect",
-          body: "We collect the information you voluntarily provide through our contact form: your name, institution, role, email address, and message. We do not use third-party advertising or cross-site tracking cookies on this site. Basic server logs (IP address, request time, and user agent) may be retained for security and abuse-prevention purposes.",
+          body: "We collect the information you voluntarily provide through our contact form: your contact and institutional details, project requirements, referral source, and consent choices. You may also provide a phone number, source material link, budget range, procurement requirements, and additional details. We do not use third-party advertising or cross-site tracking cookies on this site. Basic server logs (IP address, request time, and user agent) may be retained for security and abuse-prevention purposes.",
         },
         {
           heading: "How we use your information",
-          body: "Contact-form submissions are used solely to respond to your inquiry about a potential video engagement and to scope a proposal. We do not send marketing email to contacts who have not requested it, and we do not sell, rent, or share your information with third parties for their own marketing.",
+          body: "We use your submission to respond to your inquiry and scope a proposal. If you opt in, we also use your email address to send occasional updates. We do not send marketing email to contacts who have not requested it, and we do not sell, rent, or share your information with third parties for their own marketing.",
         },
         {
           heading: "Data retention",

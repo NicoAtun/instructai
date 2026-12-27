@@ -32,7 +32,7 @@ export function About() {
           <PageHeader
             eyebrow="About"
             title="Built for academic credibility"
-            description="InstructAI is a production studio focused exclusively on higher education. We translate complex scholarship and institutional process into clear, accessible films — for faculty, students, staff, and the public."
+            description="InstructAI is a production studio focused exclusively on higher education. We translate complex scholarship and institutional processes into clear, accessible films — for faculty, students, staff, and the public."
           />
         </div>
       </section>
@@ -42,7 +42,7 @@ export function About() {
         aria-labelledby="about-mission-heading"
       >
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
             Our mission
           </p>
           <h2
@@ -82,7 +82,7 @@ export function About() {
       >
         <div className="container py-20 sm:py-28">
           <div className="mx-auto max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
               The founder
             </p>
             <h2
@@ -115,7 +115,7 @@ export function About() {
       >
         <div className="container py-20 sm:py-28">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
               What we believe
             </p>
             <h2
@@ -155,7 +155,7 @@ export function About() {
         aria-labelledby="about-accessibility-heading"
       >
         <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
             Our approach to accessibility
           </p>
           <h2

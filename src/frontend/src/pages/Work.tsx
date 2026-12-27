@@ -124,13 +124,13 @@ const PERMISSION_BADGE_CONFIG: Record<
     icon: ShieldCheck,
     label: "Publication permitted",
     className:
-      "bg-success/15 text-success border-success/30 gap-1 inline-flex items-center",
+      "bg-success/15 text-foreground border-success/30 gap-1 inline-flex items-center",
   },
   [PermissionStatus.ApprovedWithConditions]: {
     icon: ShieldCheck,
     label: "Publication permitted with conditions",
     className:
-      "bg-success/15 text-success border-success/30 gap-1 inline-flex items-center",
+      "bg-success/15 text-foreground border-success/30 gap-1 inline-flex items-center",
   },
   [PermissionStatus.Requested]: {
     icon: ShieldQuestion,
@@ -176,11 +176,11 @@ const VERIFICATION_LABEL_CONFIG: Record<
   },
   [ClaimVerificationStatus.ClientVerified]: {
     label: "Client-verified outcome",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
   [ClaimVerificationStatus.ThirdPartyVerified]: {
     label: "Third-party verified outcome",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
 };
 
@@ -395,47 +395,53 @@ function FeaturedCaseStudyCard({
           </div>
         )}
 
-        {/* Transcript — accessible collapsible region */}
-        <Collapsible
-          open={transcriptOpen}
-          onOpenChange={setTranscriptOpen}
-          className="mt-6"
-          data-ocid={`${ocid}.transcript`}
-        >
-          <CollapsibleTrigger asChild>
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              data-ocid={`${ocid}.transcript_toggle`}
-              aria-expanded={transcriptOpen}
-              aria-controls={`${ocid}-transcript-region`}
-              className="w-full justify-between"
-            >
-              <span className="inline-flex items-center gap-2">
-                <FileText className="size-4" aria-hidden="true" />
-                {transcriptOpen ? "Hide transcript" : "Read transcript"}
-              </span>
-              <ChevronDown
-                className="size-4 transition-transform duration-200 data-[state=open]:rotate-180"
-                aria-hidden="true"
-              />
-            </Button>
-          </CollapsibleTrigger>
-          <CollapsibleContent id={`${ocid}-transcript-region`} asChild>
-            <section
-              aria-label={`Transcript for ${caseStudy.client} — ${caseStudy.department}`}
-              className="mt-3"
-            >
-              <div
-                data-ocid={`${ocid}.transcript_content`}
-                className="max-h-72 overflow-y-auto rounded-md border border-border bg-secondary/60 p-4 text-sm leading-relaxed text-foreground/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-card"
+        {caseStudy.transcript.trim() && (
+          <Collapsible
+            open={transcriptOpen}
+            onOpenChange={setTranscriptOpen}
+            className="mt-6"
+            data-ocid={`${ocid}.transcript`}
+          >
+            <CollapsibleTrigger asChild>
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                data-ocid={`${ocid}.transcript_toggle`}
+                aria-expanded={transcriptOpen}
+                aria-controls={`${ocid}-transcript-region`}
+                className="w-full justify-between"
               >
-                {caseStudy.transcript}
-              </div>
-            </section>
-          </CollapsibleContent>
-        </Collapsible>
+                <span className="inline-flex items-center gap-2">
+                  <FileText className="size-4" aria-hidden="true" />
+                  {transcriptOpen ? "Hide transcript" : "Read transcript"}
+                </span>
+                <ChevronDown
+                  className="size-4 transition-transform duration-200 data-[state=open]:rotate-180"
+                  aria-hidden="true"
+                />
+              </Button>
+            </CollapsibleTrigger>
+            <CollapsibleContent
+              forceMount
+              hidden={!transcriptOpen}
+              id={`${ocid}-transcript-region`}
+              asChild
+            >
+              <section
+                aria-label={`Transcript for ${caseStudy.client} — ${caseStudy.department}`}
+                className="mt-3"
+              >
+                <div
+                  data-ocid={`${ocid}.transcript_content`}
+                  className="max-h-72 overflow-y-auto rounded-md border border-border bg-secondary/60 p-4 text-sm leading-relaxed text-foreground/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-card"
+                >
+                  {caseStudy.transcript}
+                </div>
+              </section>
+            </CollapsibleContent>
+          </Collapsible>
+        )}
       </div>
     </article>
   );
@@ -625,7 +631,7 @@ export function Work() {
                 {project.description}
               </p>
 
-              <div className="mt-6 flex items-center gap-1.5 text-sm font-medium text-accent opacity-80 transition-smooth group-hover:opacity-100">
+              <div className="mt-6 flex items-center gap-1.5 text-sm font-medium text-primary transition-smooth group-hover:opacity-100">
                 <span>Project brief available on request</span>
                 <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
               </div>

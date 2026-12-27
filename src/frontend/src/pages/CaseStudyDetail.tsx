@@ -22,7 +22,7 @@ import {
   PlayCircle,
   Users,
 } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 // Verification label for the qualified result. Mirrors the config used on the
 // Work page so the two surfaces stay visually consistent. When the status is
@@ -42,11 +42,11 @@ const VERIFICATION_LABEL_CONFIG: Record<
   },
   [ClaimVerificationStatus.ClientVerified]: {
     label: "Client-verified outcome",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
   [ClaimVerificationStatus.ThirdPartyVerified]: {
     label: "Third-party verified outcome",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
 };
 
@@ -126,6 +126,9 @@ function NotAvailable() {
 function CaseStudyView({ caseStudy }: { caseStudy: CaseStudy }) {
   const [transcriptOpen, setTranscriptOpen] = useState(false);
   const embedUrl = getYouTubeEmbedUrl(caseStudy.videoUrl);
+  useEffect(() => {
+    document.title = `${caseStudy.client} · ${caseStudy.department} | InstructAI`;
+  }, [caseStudy.client, caseStudy.department]);
   const hasTranscript = caseStudy.transcript.trim().length > 0;
   const showQualifiedResult =
     !!caseStudy.qualifiedResult &&
@@ -197,21 +200,25 @@ function CaseStudyView({ caseStudy }: { caseStudy: CaseStudy }) {
           {/* Captions indicator + transcript link — WCAG 2.2 AA */}
           <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
             <span
-              className="inline-flex items-center gap-1.5 rounded-full border border-success/30 bg-success/15 px-2.5 py-0.5 text-[0.7rem] font-semibold uppercase tracking-wider text-success"
+              className="inline-flex items-center gap-1.5 rounded-full border border-success/30 bg-success/15 px-2.5 py-0.5 text-[0.7rem] font-semibold uppercase tracking-wider text-foreground"
               data-ocid="case_study.captions_indicator"
             >
               <Captions className="size-3.5" aria-hidden="true" />
               Captions available
             </span>
             {hasTranscript && (
-              <a
-                href="#transcript"
+              <button
+                type="button"
+                onClick={() => {
+                  setTranscriptOpen(true);
+                  document.getElementById("transcript")?.focus();
+                }}
                 data-ocid="case_study.transcript_link"
                 className="inline-flex items-center gap-1.5 text-sm font-medium text-accent underline-offset-4 transition-smooth hover:text-accent/80 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded-sm"
               >
                 <FileText className="size-4" aria-hidden="true" />
                 Jump to transcript
-              </a>
+              </button>
             )}
             <a
               href={caseStudy.videoUrl}
@@ -311,6 +318,7 @@ function CaseStudyView({ caseStudy }: { caseStudy: CaseStudy }) {
       {hasTranscript && (
         <section
           id="transcript"
+          tabIndex={-1}
           className="mt-10 scroll-mt-24"
           data-ocid="case_study.transcript_section"
           aria-label={`Transcript for ${caseStudy.client} — ${caseStudy.department}`}
@@ -340,7 +348,12 @@ function CaseStudyView({ caseStudy }: { caseStudy: CaseStudy }) {
                 />
               </Button>
             </CollapsibleTrigger>
-            <CollapsibleContent id="case-study-transcript-region" asChild>
+            <CollapsibleContent
+              forceMount
+              hidden={!transcriptOpen}
+              id="case-study-transcript-region"
+              asChild
+            >
               <div
                 data-ocid="case_study.transcript_content"
                 className="mt-4 max-h-96 overflow-y-auto rounded-md border border-border bg-secondary/60 p-5 text-sm leading-relaxed text-foreground/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-card"

@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 
 interface PageHeaderProps {
+  as?: "h1" | "h2";
   eyebrow?: string;
   title: string;
   description?: string;
@@ -8,6 +9,7 @@ interface PageHeaderProps {
 }
 
 export function PageHeader({
+  as: Heading = "h1",
   eyebrow,
   title,
   description,
@@ -16,13 +18,13 @@ export function PageHeader({
   return (
     <header className={cn("mx-auto max-w-3xl text-center", className)}>
       {eyebrow && (
-        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
           {eyebrow}
         </p>
       )}
-      <h1 className="font-display text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+      <Heading className="font-display text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
         {title}
-      </h1>
+      </Heading>
       {description && (
         <p className="mt-5 text-lg leading-relaxed text-muted-foreground text-balance">
           {description}

@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 
 const NAV_LINKS = [
   { label: "Work", to: "/work" },
@@ -135,7 +135,7 @@ function Header() {
             size="icon"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            aria-controls={menuId}
+            aria-controls={open ? menuId : undefined}
             data-ocid="nav.menu.toggle"
             onClick={() => setOpen((v) => !v)}
           >
@@ -148,8 +148,6 @@ function Header() {
         <div
           ref={menuRef}
           id={menuId}
-          role="menu"
-          aria-label="Primary navigation"
           className="border-t border-border bg-card md:hidden"
         >
           <div className="container flex flex-col gap-3 py-4">
@@ -210,6 +208,17 @@ function Footer() {
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const { pathname } = useLocation();
+  const page = [...NAV_LINKS, ...FOOTER_LINKS].find(
+    (link) => link.to === pathname,
+  );
+  const title =
+    page?.label ?? (pathname.startsWith("/work/") ? "Case Study" : undefined);
+  useLayoutEffect(() => {
+    document.title = title
+      ? `${title} | InstructAI`
+      : "InstructAI — Explainer Videos for Higher Education";
+  }, [title]);
   return (
     <div className="flex min-h-dvh flex-col bg-background">
       <a

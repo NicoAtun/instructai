@@ -1121,7 +1121,7 @@ export function Contact() {
                 <Section
                   index={4}
                   title="Additional Information"
-                  description="Optional context that helps us scope and quote accurately."
+                  description="Tell us how you heard about us. Other details in this section are optional."
                 >
                   <Field
                     id="sourceMaterialLink"
@@ -1372,8 +1372,11 @@ export function Contact() {
                     )}
                   </Button>
                   <p className="text-xs leading-relaxed text-muted-foreground">
-                    A producer responds within two business days. We never share
-                    your information.
+                    A producer responds within two business days. See our{" "}
+                    <a href="/privacy" className="underline">
+                      Privacy Policy
+                    </a>{" "}
+                    for how we use your information.
                   </p>
                 </div>
               </form>

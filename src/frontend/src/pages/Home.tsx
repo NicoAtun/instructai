@@ -114,7 +114,7 @@ const PROCESS_STAGES = [
   {
     step: "04",
     title: "Review and Deploy",
-    body: "You review, we revise, and we deliver captioned files ready to embed on websites, in email, orientation, and learning platforms.",
+    body: "You review, we revise, and we deliver captioned files ready to embed on websites, in emails and orientation materials, and on learning platforms.",
   },
 ] as const;
 
@@ -168,18 +168,18 @@ function HeroVideoCard() {
           <p className="text-xs font-semibold uppercase tracking-wider text-accent">
             UMBC Student Disability Services
           </p>
-          <h3 className="mt-1 font-display text-lg font-semibold text-foreground">
-            How to request exam accommodations
-          </h3>
+          <h2 className="mt-1 font-display text-lg font-semibold text-foreground">
+            Getting to know UMBC Student Disability Services
+          </h2>
         </div>
         <Link
           to="/work/$id"
           params={{ id: "1" }}
-          data-ocid="home.hero.video.transcript"
+          data-ocid="home.hero.video.case_study"
           className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-primary transition-smooth hover:text-accent"
         >
           <FileText className="size-4" aria-hidden="true" />
-          View transcript
+          View case study
         </Link>
       </div>
     </motion.div>
@@ -192,7 +192,15 @@ function HeroVideoCard() {
 
 function HeroSection() {
   const { data: settings } = useSiteSettings();
-  const schedulingUrl = settings?.schedulingUrl?.trim();
+  const configuredUrl = settings?.schedulingUrl?.trim();
+  // The original seeded Calendly event is invalid. Keep future settings usable.
+  const schedulingUrl =
+    configuredUrl &&
+    !/^https?:\/\/(?:www\.)?calendly\.com\/instructai\/30min\/?(?:[?#]|$)/i.test(
+      configuredUrl,
+    )
+      ? configuredUrl
+      : undefined;
 
   return (
     <section
@@ -257,7 +265,7 @@ function HeroSection() {
                 >
                   <Link to="/contact" className="gap-2">
                     <CalendarClock className="size-4" aria-hidden="true" />
-                    Schedule a Meeting
+                    Request a Meeting
                   </Link>
                 </Button>
               )}
@@ -292,12 +300,12 @@ const PERMISSION_BADGE_CONFIG: Record<
   [PermissionStatus.Approved]: {
     icon: ShieldCheck,
     label: "Publication permitted",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
   [PermissionStatus.ApprovedWithConditions]: {
     icon: ShieldCheck,
     label: "Publication permitted with conditions",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
   [PermissionStatus.Requested]: {
     icon: ShieldQuestion,
@@ -353,11 +361,11 @@ const VERIFICATION_LABEL_CONFIG: Record<
   },
   [ClaimVerificationStatus.ClientVerified]: {
     label: "Client-verified outcome",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
   [ClaimVerificationStatus.ThirdPartyVerified]: {
     label: "Third-party verified outcome",
-    className: "bg-success/15 text-success border-success/30",
+    className: "bg-success/15 text-foreground border-success/30",
   },
 };
 
@@ -526,7 +534,7 @@ function CaseStudyCard({
         ) : null}
 
         {/* Transcript — accessible expandable region */}
-        {study.transcript ? (
+        {study.transcript.trim() ? (
           <div className="mt-1">
             <button
               type="button"
@@ -639,6 +647,7 @@ function ProblemsSection() {
       className="container py-20 sm:py-24 lg:py-28"
     >
       <PageHeader
+        as="h2"
         eyebrow="Problems we solve"
         title="The same questions, every term"
         description="Campus offices spend extraordinary staff time answering questions that a single clear video can resolve — permanently and consistently."
@@ -706,6 +715,7 @@ function ApplicationsSection() {
     >
       <div className="container py-20 sm:py-24 lg:py-28">
         <PageHeader
+          as="h2"
           eyebrow="Campus applications"
           title="Where explainer videos work hardest"
           description="From accessibility services to financial aid, every campus office has processes that students struggle to follow in writing alone."
@@ -749,6 +759,7 @@ function ProcessSection() {
       className="container py-20 sm:py-24 lg:py-28"
     >
       <PageHeader
+        as="h2"
         eyebrow="Production process"
         title="From process map to deployed video"
         description="A focused four-stage workflow that keeps your subject-matter experts in control of accuracy at every step."
